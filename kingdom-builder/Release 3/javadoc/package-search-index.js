@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","url":"allpackages-index.html"},{"m":"ups","l":"ups"},{"m":"ups","l":"ups.controller"},{"m":"ups","l":"ups.gui"},{"m":"ups","l":"ups.model"},{"m":"ups","l":"ups.network"},{"m":"ups","l":"ups.util"}]

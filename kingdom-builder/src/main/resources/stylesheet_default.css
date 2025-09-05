@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Jolly+Lodger&family=Rubik+Wet+Paint&display=swap');
+/*Main Background*/
+GridPane, BorderPane, StackPane {
+    -fx-background-image: url("indigo-blue-painting.jpg");
+    -fx-background-position: center center;
+    -fx-background-repeat: stretch;
+    -fx-background-size: cover;
+}
+
+/*Scroll above main background*/
+#main-bg-paper {
+    -fx-background-image: url("old-paper-scroll.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+    -fx-background-size: 60%;
+}
+
+/*CSS-Style for buttons*/
+.button {
+    -fx-shape: "M0,0 L3,0 L3.2,-0.2 L3.2,2.2 L3,2 L0,2 L-0.2,2.2 L-0.2,-0.2 Z";
+    -fx-background-color: #1B2F4AFF;
+    -fx-background-radius: 8px;
+    -fx-pref-height: 50px;
+    -fx-pref-width: 150px;
+
+    -fx-border-width: 3px;
+    -fx-border-color: #E8E8E8;
+
+    -fx-text-fill: #E8E8E8;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #95aed1;
+    -fx-border-color: #1B2F4AFF;
+    -fx-text-fill: #1B2F4AFF;
+}
+
+.text {
+    -fx-font-family: "Jolly Lodger";
+    -fx-font-size: 24px;
+}
+/*Set specific Label Color to white*/
+#label-inGame {
+    -fx-text-fill: white;
+}
+
+/*SideBar: left+right from BorderPane from GameViewBuilder*/
+#sideBar {
+    -fx-background-image: url("old-paper-scroll.png");
+    -fx-background-repeat: space;
+    -fx-background-size: 100% 100%;
+    -fx-padding: 75;
+}
+.separator {
+    -fx-max-width: 300;
+    -fx-background-color: black;
+}
+
+.check-box {
+    selected-box-color: #1B2F4AFF;
+    box-color: #1B2F4AFF;
+    mark-color: #95aed1;
+}
+.check-box:selected {
+    -fx-background-color: selected-box-color;
+}
+.check-box .box {
+    -fx-background-color: box-color;
+}
+.check-box:selected .box > .mark,
+.check-box:indeterminate > .box > .mark {
+    -fx-background-color: mark-color;
+}
